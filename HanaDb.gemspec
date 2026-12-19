@@ -25,7 +25,7 @@ Gem::Specification.new do |spec|
   end
   spec.bindir        = "exe"
   spec.add_development_dependency 'rails', '~> 0', '>= 0'
-  spec.add_dependency("activerecord",'~> 6.1', '< 8.1')
+  spec.add_dependency("activerecord",'>= 6.1', '< 8.1')
   spec.executables   = spec.files.grep(%r{^exe/}) { |f| File.basename(f) }
   spec.require_paths = ["lib"]
 end
